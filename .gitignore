@@ -1,0 +1,17 @@
+.streamlit/secrets.toml
+.env
+__pycache__/
+.venv/
+.DS_Store
+*.zip
+
+# Original Kaggle files: too large, download them from Kaggle
+reviews_*.csv
+!reviews_hard.csv
+product_info.csv
+dataset/
+
+# Personal files
+make_batches.py
+.vscode/
+HUONG_DAN_DOC_CODE.md

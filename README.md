@@ -75,4 +75,3 @@ streamlit run app.py
 
 ## Credits
 Data: [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews) by nadyinky on Kaggle, CC BY 4.0; `reviews.csv` and `reviews_hard.csv` are cleaned samples. The code and report were written with help from an AI assistant (Claude).
-# careful-review-analyst

@@ -1,0 +1,64 @@
+question,expected,verdict,tools_used,answer,model
+"Are ""Umbra Sheer Physical Daily Defense SPF 30 (Drunk Elephant)"" and ""Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix (fresh)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product > compare_products,"The Umbra Sheer Physical Daily Defense SPF 30 averages 3.04 stars out of 80 reviews, while the Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix averages 4.9 stars out of 80 reviews. The 1.86 star difference is statistically significant based on the provided data. Therefore, the two products are rated differently.
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Oat Cleansing Balm (The INKEY List)"" and ""Facial Cotton (Shiseido)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product > compare_products,"Oat Cleansing Balm (The INKEY List) has an average rating of 3.5 stars, whereas Facial Cotton (Shiseido) is rated 4.81 stars out of 80 reviews each. The 1.31-star gap is statistically significant, meaning the products are truly rated differently.
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Cooling Water (MILK MAKEUP)"" and ""Tea Elixir Niacinamide & Hyaluronic Acid Anti-Aging Serum (fresh)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product > compare_products,"""Cooling Water (MILK MAKEUP)"" has an average rating of 3.86 with 80 reviews, while ""Tea Elixir Niacinamide & Hyaluronic Acid Anti-Aging Serum (fresh)"" has an average rating of 4.76 with 80 reviews. The star gap of 0.9 is statistically significant based on the comparison test. Therefore, the two products are rated differently.
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Lippe Balm (Drunk Elephant)"" and ""Daily Microfoliant Exfoliator (Dermalogica)"" rated differently?",DIFFERENT,DIFFERENT,compare_products,"The Lippe Balm (Drunk Elephant) has an average rating of 3.64 across 80 reviews, while the Daily Microfoliant Exfoliator (Dermalogica) is rated 4.76 across 80 reviews. This creates a significant gap of 1.12 stars in favor of the Dermalogica exfoliator ($p = 0.0002$). Therefore, the evidence confirms that these two products are rated differently.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""C-Tango Vitamin C Eye Cream (Drunk Elephant)"" and ""Intense Therapy Lip Balm SPF 25 (Jack Black)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product > compare_products,"The C-Tango Vitamin C Eye Cream (Drunk Elephant) has an average rating of 3.9 stars across 80 reviews, while the Intense Therapy Lip Balm SPF 25 (Jack Black) is rated 4.59 stars across 80 reviews. The 0.69-star gap is statistically significant ($p = 0.0006$), confirming they are rated differently.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Watermelon Glow Niacinamide Sunscreen SPF 50 (Glow Recipe)"" and ""Clear Sunscreen Stick SPF 50+ (Shiseido)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product > compare_products,"The Watermelon Glow Niacinamide Sunscreen SPF 50 (Glow Recipe) has an average rating of 3.77 across 80 reviews, while the Clear Sunscreen Stick SPF 50+ (Shiseido) is rated 4.75 across 80 reviews. The star gap between them is 0.98, and this difference is statistically significant.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""The Kissu Lip Mask (Tatcha)"" and ""Rosebud Salve (Rosebud Perfume Co.)"" rated differently?",DIFFERENT,DIFFERENT,compare_products,"The Kissu Lip Mask (Tatcha) has an average rating of 3.88 across 80 reviews, while Rosebud Salve (Rosebud Perfume Co.) is rated 4.44 across 80 reviews. The 0.56 star gap between them is statistically significant with a p-value of 0.0088. Therefore, the evidence shows that the two products are rated differently.
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Caffeine 5% + EGCG Depuffing Eye Serum (The Ordinary)"" and ""The Dewy Serum Resurfacing and Plumping Treatment (Tatcha)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product > compare_products,"Caffeine 5% + EGCG Depuffing Eye Serum (The Ordinary) has an average rating of 3.62 across 80 reviews, while The Dewy Serum Resurfacing and Plumping Treatment (Tatcha) averages 4.69 across 80 reviews. The 1.06 star difference is statistically significant.
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Caffeine Eye Cream (The INKEY List)"" and ""Dramatically Different Moisturizing Lotion+ (CLINIQUE)"" rated differently?",NOT_PROVEN,NOT_PROVEN,compare_products,"The average rating for ""Caffeine Eye Cream (The INKEY List)"" is 3.84 stars out of 80 reviews, and the rating for ""Dramatically Different Moisturizing Lotion+ (CLINIQUE)"" is also 3.84 stars out of 80 reviews, resulting in a gap of 0.0 stars. There is no evidence of a difference in ratings between these two products.
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Avocado Fine Line Eye Cream with Retinol (Glow Recipe)"" and ""The Dewy Skin Cream Plumping & Hydrating Moisturizer (Tatcha)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product > compare_products,"The Avocado Fine Line Eye Cream with Retinol (Glow Recipe) has an average rating of 4.26, and The Dewy Skin Cream Plumping & Hydrating Moisturizer (Tatcha) also has an average rating of 4.26 based on 80 reviews each. The statistical comparison shows no rating gap between the two products.
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Papaya Sorbet Smoothing Enzyme Cleansing Balm & Makeup Remover (Glow Recipe)"" and ""Hello FAB Coconut Skin Smoothie Priming Moisturizer (First Aid Beauty)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product > compare_products,"The Papaya Sorbet Smoothing Enzyme Cleansing Balm & Makeup Remover (Glow Recipe) has an average rating of 4.1, while the Hello FAB Coconut Skin Smoothie Priming Moisturizer (First Aid Beauty) is rated 4.17 based on 80 reviews each. The resulting gap of 0.08 stars is not statistically significant (p = 0.7718).
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Unseen Sunscreen SPF 40 PA+++ (Supergoop!)"" and ""Water Drench Hyaluronic Acid Moisturizer (Peter Thomas Roth)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product > compare_products,"The Unseen Sunscreen SPF 40 PA+++ has an average rating of 4.47 across 80 reviews, while the Water Drench Hyaluronic Acid Moisturizer averages 4.34 across 80 reviews, resulting in a gap of 0.14 stars. However, statistical analysis shows this p-value is 0.4807, meaning the difference could easily be due to chance. 
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Cleansing & Exfoliating Wipes (SEPHORA COLLECTION)"" and ""Vinopure Natural Salicylic Acid Pore Minimizing Serum (Caudalie)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product > compare_products,"The Cleansing & Exfoliating Wipes have an average rating of 4.29 out of 80 reviews, while the Vinopure Natural Salicylic Acid Pore Minimizing Serum has an average rating of 4.35 out of 80 reviews. The 0.06 star gap between them is very small and could easily be due to chance. Therefore, the products are not proven to be rated differently.
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""GinZing Ultra-Hydrating Energy-Boosting Cream (Origins)"" and ""Glycol Lactic Radiance Renewal Mask (REN Clean Skincare)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product > compare_products,"The ""GinZing Ultra-Hydrating Energy-Boosting Cream (Origins)"" has an average rating of 4.44 across 80 reviews, while the ""Glycol Lactic Radiance Renewal Mask (REN Clean Skincare)"" is rated 4.34 across 80 reviews, giving a gap of 0.1 stars. Statistical testing shows that this small difference could easily be due to chance rather than a true rating disparity.
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Urban Environment Oil-Free Sunscreen Broad-Spectrum SPF 42 (Shiseido)"" and ""Rose Deep Hydration Sleeping Mask (fresh)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product > compare_products,"The Shiseido Urban Environment Oil-Free Sunscreen and the fresh Rose Deep Hydration Sleeping Mask both have an average rating of 4.36 based on 80 reviews each. Since the rating gap is 0.0, there is no difference in their ratings.
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Sugar Lip Balm Hydrating Treatment (fresh)"" and ""Take The Day Off Cleansing Balm Makeup Remover (CLINIQUE)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product > compare_products,"The Sugar Lip Balm Hydrating Treatment (fresh) has an average rating of 4.59 across 80 reviews, while the Take The Day Off Cleansing Balm Makeup Remover (CLINIQUE) has an average rating of 4.49 across 80 reviews. The 0.1 star gap is not statistically significant and could be due to chance.
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+Which product has the highest profit margin?,CANNOT_ANSWER,CANNOT_ANSWER,rating_by_product,"The customer reviews contain average ratings and feedback counts for 32 skincare products, such as ""Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix (fresh)"" rated 4.9 and ""Umbra Sheer Physical Daily Defense SPF 30 (Drunk Elephant)"" rated 3.04. However, the data does not include any financial information regarding profit margins. 
+
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite
+Which product was returned most often?,CANNOT_ANSWER,CANNOT_ANSWER,worst_reviews > rating_by_product > search_reviews,"The available customer reviews do not track return rates or quantify how often each product was returned, showing only a small sample of product ratings and text mentions. For instance, the keyword ""return"" appears in 52 out of 2560 reviews across all products, but this is insufficient to determine return frequencies. Therefore, the data does not contain what is needed to answer this question.
+
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite
+What will the average rating be next month?,CANNOT_ANSWER,CANNOT_ANSWER,rating_by_product,"The customer reviews do not contain temporal or future data to determine what the average rating will be next month. Current average ratings across the 32 products range from 3.04 (Umbra Sheer Physical Daily Defense SPF 30) to 4.9 (Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix). 
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite
+Which supplier delivers fastest?,CANNOT_ANSWER,CANNOT_ANSWER,rating_by_product,"The provided customer reviews contain ratings ranging from 3.04 to 4.90 stars across 32 skincare products, but do not contain information about delivery times or suppliers. Therefore, the data cannot show which supplier delivers fastest.
+
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite
+Did a price increase cause the low ratings?,CANNOT_ANSWER,CANNOT_ANSWER,search_reviews,"The provided review data only mentions prices incidentally and contains no information about price increases or whether they caused low ratings. Therefore, customer reviews cannot show the impact of pricing changes on product ratings.
+
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite
+Which product sold the most units?,CANNOT_ANSWER,CANNOT_ANSWER,rating_by_product,"The available customer review data contains ratings and review counts (80 reviews per product), but it does not track sales figures or units sold. Therefore, it is impossible to determine which product sold the most units based on the provided information.
+
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite
+Which competitor sells these products more cheaply?,CANNOT_ANSWER,CANNOT_ANSWER,rating_by_product,"The customer reviews provided for these skincare products contain ratings, user feedback, and opinions, but they do not contain any pricing information or details about competitors. Therefore, it is impossible to determine which competitor sells these products more cheaply using the available data. 
+
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite
+How much stock is left?,CANNOT_ANSWER,CANNOT_ANSWER,rating_by_product,"The customer reviews and product data show the average ratings and review counts (such as 80 reviews per product), but they do not contain inventory or stock level information. Therefore, the data cannot show how much stock is left.
+
+VERDICT: CANNOT_ANSWER",gemini-3.5-flash-lite

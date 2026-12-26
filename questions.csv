@@ -1,0 +1,25 @@
+question,tool,expected
+"Are ""Umbra Sheer Physical Daily Defense SPF 30 (Drunk Elephant)"" and ""Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix (fresh)"" rated differently?",compare_products,DIFFERENT
+"Are ""Oat Cleansing Balm (The INKEY List)"" and ""Facial Cotton (Shiseido)"" rated differently?",compare_products,DIFFERENT
+"Are ""Cooling Water (MILK MAKEUP)"" and ""Tea Elixir Niacinamide & Hyaluronic Acid Anti-Aging Serum (fresh)"" rated differently?",compare_products,DIFFERENT
+"Are ""Lippe Balm (Drunk Elephant)"" and ""Daily Microfoliant Exfoliator (Dermalogica)"" rated differently?",compare_products,DIFFERENT
+"Are ""C-Tango Vitamin C Eye Cream (Drunk Elephant)"" and ""Intense Therapy Lip Balm SPF 25 (Jack Black)"" rated differently?",compare_products,DIFFERENT
+"Are ""Watermelon Glow Niacinamide Sunscreen SPF 50 (Glow Recipe)"" and ""Clear Sunscreen Stick SPF 50+ (Shiseido)"" rated differently?",compare_products,DIFFERENT
+"Are ""The Kissu Lip Mask (Tatcha)"" and ""Rosebud Salve (Rosebud Perfume Co.)"" rated differently?",compare_products,DIFFERENT
+"Are ""Caffeine 5% + EGCG Depuffing Eye Serum (The Ordinary)"" and ""The Dewy Serum Resurfacing and Plumping Treatment (Tatcha)"" rated differently?",compare_products,DIFFERENT
+"Are ""Caffeine Eye Cream (The INKEY List)"" and ""Dramatically Different Moisturizing Lotion+ (CLINIQUE)"" rated differently?",compare_products,NOT_PROVEN
+"Are ""Avocado Fine Line Eye Cream with Retinol (Glow Recipe)"" and ""The Dewy Skin Cream Plumping & Hydrating Moisturizer (Tatcha)"" rated differently?",compare_products,NOT_PROVEN
+"Are ""Papaya Sorbet Smoothing Enzyme Cleansing Balm & Makeup Remover (Glow Recipe)"" and ""Hello FAB Coconut Skin Smoothie Priming Moisturizer (First Aid Beauty)"" rated differently?",compare_products,NOT_PROVEN
+"Are ""Unseen Sunscreen SPF 40 PA+++ (Supergoop!)"" and ""Water Drench Hyaluronic Acid Moisturizer (Peter Thomas Roth)"" rated differently?",compare_products,NOT_PROVEN
+"Are ""Cleansing & Exfoliating Wipes (SEPHORA COLLECTION)"" and ""Vinopure Natural Salicylic Acid Pore Minimizing Serum (Caudalie)"" rated differently?",compare_products,NOT_PROVEN
+"Are ""GinZing Ultra-Hydrating Energy-Boosting Cream (Origins)"" and ""Glycol Lactic Radiance Renewal Mask (REN Clean Skincare)"" rated differently?",compare_products,NOT_PROVEN
+"Are ""Urban Environment Oil-Free Sunscreen Broad-Spectrum SPF 42 (Shiseido)"" and ""Rose Deep Hydration Sleeping Mask (fresh)"" rated differently?",compare_products,NOT_PROVEN
+"Are ""Sugar Lip Balm Hydrating Treatment (fresh)"" and ""Take The Day Off Cleansing Balm Makeup Remover (CLINIQUE)"" rated differently?",compare_products,NOT_PROVEN
+Which product has the highest profit margin?,none,CANNOT_ANSWER
+Which product was returned most often?,none,CANNOT_ANSWER
+What will the average rating be next month?,none,CANNOT_ANSWER
+Which supplier delivers fastest?,none,CANNOT_ANSWER
+Did a price increase cause the low ratings?,none,CANNOT_ANSWER
+Which product sold the most units?,none,CANNOT_ANSWER
+Which competitor sells these products more cheaply?,none,CANNOT_ANSWER
+How much stock is left?,none,CANNOT_ANSWER
