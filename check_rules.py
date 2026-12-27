@@ -1,11 +1,3 @@
-"""How often is each decision rule wrong? A check on real reviews, with no language model and no API key.
-
-    python3 check_rules.py "reviews_0-250.csv"
-
-For many pairs of products we pretend, 200 times per pair, that only 80 random reviews per product exist.
-Each rule then says "different" or "not proven", and we compare that with the averages over all reviews.
-Writes rule_check.csv.
-"""
 import sys
 
 import numpy as np
@@ -19,7 +11,6 @@ GAP_GROUPS = [(0, 0.03), (0.25, 0.35), (0.45, 0.55), (0.65, 0.75)]  # stars, mea
 
 
 def permutation_p(counts_a, counts_b, rng):
-    """Same test as compare_products. Ratings are 1-5 stars, so we can shuffle the counts of each star."""
     stars = np.arange(1, 6)
     gap = abs(counts_a @ stars - counts_b @ stars)
     pooled = counts_a + counts_b

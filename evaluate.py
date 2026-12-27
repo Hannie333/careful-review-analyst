@@ -1,11 +1,3 @@
-"""Run the experiment: the same questions to version A (no statistical test) and version B (with it).
-
-    python3 evaluate.py          first set: 24 questions
-    python3 evaluate.py hard     harder set: 24 questions about misleading samples (see build_hard_set.py)
-
-Takes roughly 10-20 minutes on a free API key. If it stops, run it again: finished questions are kept.
-To start over, delete the results files. Writes report.md or report_hard.md.
-"""
 import os
 import sys
 import time

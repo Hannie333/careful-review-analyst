@@ -1,9 +1,3 @@
-"""Careful Review Analyst: an AI agent that checks the evidence before it compares products.
-
-Loop: the LLM picks a tool -> Python runs it -> the LLM reads the result -> repeat or answer.
-
-    python3 agent.py "Which product has the lowest average rating?"
-"""
 import difflib
 import json
 import os
@@ -23,14 +17,14 @@ from sklearn.pipeline import make_pipeline
 BASE_URL = os.getenv("LLM_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai/")
 MODEL = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
 MAX_STEPS = 6        # stops the agent from looping forever
-MIN_GAP = 0.3        # smallest gap in stars worth acting on (a choice, not a scientific standard)
-ALPHA = 0.05         # usual threshold for "unlikely to be chance"
+MIN_GAP = 0.3        # stars, my own choice
+ALPHA = 0.05
 SHUFFLES = 5000
 
 REVIEWS = os.getenv("REVIEWS_FILE", "reviews.csv")  # evaluate.py switches this for the harder set
 df = pd.read_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), REVIEWS))
 
-# TF-IDF + logistic regression, trained on star ratings (3-star reviews are left out).
+# 3-star reviews are left out
 _train = df[df["rating"] != 3]
 classifier = make_pipeline(
     TfidfVectorizer(ngram_range=(1, 2), max_features=20000),
@@ -39,9 +33,7 @@ classifier = make_pipeline(
 classifier.fit(_train["text"], _train["rating"].ge(4).map({True: "positive", False: "negative"}))
 
 
-# ---------------------------------------------------------------- 1. Tools
 def find_product(name):
-    """Return the exact product name, or raise an error the LLM can learn from."""
     names = df["product"].unique()
     exact = [n for n in names if n.lower() == name.strip().lower()]
     partial = [n for n in names if name.strip().lower() in n.lower()]
@@ -75,13 +67,12 @@ def predict_sentiment(text):
 
 
 def compare_products(product_a, product_b):
-    """Permutation test: if the product label did not matter, how often would we see a gap this big?"""
     a_name, b_name = find_product(product_a), find_product(product_b)
     a = df.loc[df["product"] == a_name, "rating"].to_numpy()
     b = df.loc[df["product"] == b_name, "rating"].to_numpy()
     gap = abs(a.mean() - b.mean())
 
-    # Mix all ratings together, deal them into two random groups, and measure the gap. Repeat.
+    # permutation test
     rng = np.random.default_rng(0)
     pooled = np.tile(np.concatenate([a, b]), (SHUFFLES, 1))
     shuffled = rng.permuted(pooled, axis=1)
@@ -100,7 +91,6 @@ def compare_products(product_a, product_b):
 
 
 def reviews_needed(gap):
-    """Reviews per product for an 80% chance of detecting a gap of this size at the 5% level."""
     gap = float(gap)
     if gap <= 0:
         raise ValueError("gap must be greater than 0")
@@ -108,7 +98,7 @@ def reviews_needed(gap):
     return {"gap_in_stars": gap, "reviews_per_product": int(np.ceil(2 * (1.96 + 0.84) ** 2 * variance / gap ** 2))}
 
 
-# Each tool: (function, description the LLM reads, {argument: description}, [optional arguments])
+# name: (function, description, arguments, optional arguments)
 TOOLS = {
     "rating_by_product": (
         rating_by_product, "Average star rating and review count of every product.", {}, []),
@@ -131,7 +121,7 @@ TOOLS = {
         {"gap": "Gap in stars, for example 0.2"}, []),
 }
 
-# Version A has no statistical tools. Version B has all of them. Everything else is identical.
+# A: no statistical tools, B: all tools
 STATISTICAL_TOOLS = {"compare_products", "reviews_needed"}
 VERSIONS = {"A": [t for t in TOOLS if t not in STATISTICAL_TOOLS], "B": list(TOOLS)}
 
@@ -158,9 +148,7 @@ def tool_schemas(version):
     return schemas
 
 
-# ---------------------------------------------------------------- 2. Agent loop
 def run_tool(name, raw_args, version):
-    """Run a tool. Errors go back to the LLM so it can correct itself."""
     try:
         if name not in VERSIONS[version]:
             raise ValueError(f"there is no tool called {name}")
@@ -170,7 +158,6 @@ def run_tool(name, raw_args, version):
 
 
 def ask(question, version="B"):
-    """Return (answer, trace). The trace lists every tool call, in order."""
     client = OpenAI(api_key=os.environ["LLM_API_KEY"], base_url=BASE_URL, timeout=60, max_retries=3)
     messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": question}]
     trace = []
@@ -195,7 +182,7 @@ def get_verdict(answer):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        sys.exit(__doc__)
+        sys.exit('Usage: python3 agent.py "your question"')
     if not os.getenv("LLM_API_KEY"):
         sys.exit("LLM_API_KEY is empty. Set it in this Terminal window first.")
     print(f"Asking {MODEL}...", flush=True)

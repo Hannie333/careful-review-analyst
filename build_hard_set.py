@@ -1,14 +1,3 @@
-"""Build the harder question set, made after the first 24 questions turned out to be too easy.
-
-    python3 build_hard_set.py "reviews_0-250.csv"
-
-  - 12 pairs that are nearly equal on all reviews (at most 0.03 stars) but look 0.2-0.45 stars apart in the
-    80 reviews the agent sees. They are picked BECAUSE the sample is misleading, so an error rate on this set
-    is a stress test, not an everyday error rate.
-  - 12 pairs with a real gap of 0.4-0.6 stars, picked without looking at the sample.
-
-Writes reviews_hard.csv, questions_hard.csv and truth_hard.csv (do not show the agent).
-"""
 import sys
 
 import numpy as np
@@ -30,7 +19,6 @@ order, used = np.random.default_rng(SEED).permutation(len(first)), set()
 
 
 def pick(condition):
-    """Random pairs that meet the condition. Each product is used only once."""
     chosen = []
     for i in order[condition[order]]:
         if len(chosen) < PAIRS and first[i] not in used and second[i] not in used:

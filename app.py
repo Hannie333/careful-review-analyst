@@ -1,4 +1,3 @@
-"""Web demo. Run locally with: streamlit run app.py"""
 import streamlit as st
 
 from agent import ask, df, get_verdict
