@@ -2,6 +2,8 @@
 
 An AI agent that knows when the data is not enough to decide.
 
+**[Try the demo](https://careful-review-analyst-ph6fpty6vmkjdjwmrrcdw7.streamlit.app)** · **[Read the report](PROJECT_REPORT.md)**
+
 ## The problem
 A shop manager is choosing between two face creams. After 80 reviews each, one has 4.3 stars and the other 4.1. Is one really better, or is the gap just chance? This agent checks the evidence before it answers.
 
@@ -30,7 +32,7 @@ The 0.3-star threshold is a choice, not a scientific standard.
 
 Each product has at least 500 reviews, and the average over all of them is treated as the truth. The agent only sees 80 random reviews per product. The 24 questions cover 8 pairs with a real gap (at least 0.7 stars), 8 pairs with almost no gap (at most 0.03 stars), and 8 questions the data cannot answer. Version A has no statistical tools; version B has them. The model, instructions and data are the same.
 
-### Result: no difference, because the questions were too easy
+### First result: no difference, because the questions were too easy
 
 | Question type | A: without the test | B: with the test |
 | --- | --- | --- |
@@ -48,15 +50,23 @@ Version B ran the test in all 16 comparisons, but it had no errors to prevent. I
 
 For nearly equal products, trusting any gap of 0.2 stars gives a false claim 24% of the time. The agent's test brings this down to about 4%. The cost is that with 80 reviews it finds a real gap of about 0.3 stars only 36% of the time, so "not proven" never means "the same".
 
-### Next
+### Harder questions: B does slightly better, but it is not proof
 
-`build_hard_set.py` makes 24 harder questions where the sample is often misleading. The agent has not answered them yet. The full story is in [PROJECT_REPORT.md](PROJECT_REPORT.md).
+`build_hard_set.py` makes 24 harder questions. In 12 pairs the products are nearly equal, but the sample was picked because it is misleading.
+
+| Question type | A: without the test | B: with the test |
+| --- | --- | --- |
+| Nearly equal, but the sample misleads (12) | 6 correct | 8 correct |
+| Real gap of 0.4 to 0.6 stars (12) | 10 correct | 10 correct |
+| Total (24) | 16 correct | 18 correct |
+
+The versions disagreed on only four pairs: B was right on three and A on one, a split that chance often gives (exact test, p = 0.63). By the agent's own standard, the benefit is "not proven". The clearer difference is consistency: B followed the test on every pair, while A judged similar gaps differently.
 
 ## Data cleaning
 Sephora shows the same reviews under a product and its "Mini" version. Of about 601,000 usable reviews in the file, 92,412 were repeats. Each review is kept once, under the full-size product.
 
 ## Limitations
-- One run per version, 24 questions and one language model, so the result is a first indication, not proof.
+- One run per version, two sets of 24 questions and one language model, so the result is a first indication, not proof.
 - Star ratings are subjective and people with strong opinions are more likely to write a review.
 - The average over all reviews is only an approximation of the truth.
 - The rule check measures the test, not the agent. The agent could still ignore or misread it.

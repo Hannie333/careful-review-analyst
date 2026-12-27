@@ -1,0 +1,66 @@
+question,expected,verdict,tools_used,answer,model
+"Are ""The Essence Skincare Boosting Treatment (Tatcha)"" and ""Rose Deep Hydration Sleeping Mask (fresh)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product,"The Essence Skincare Boosting Treatment (Tatcha) has an average rating of 4.6 based on 80 reviews, while the Rose Deep Hydration Sleeping Mask (fresh) has an average rating of 4.39 based on 80 reviews. Given the small sample size and close ratings, the gap may be due to chance.
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""GinZing Ultra-Hydrating Energy-Boosting Cream (Origins)"" and ""The Rice Polish Foaming Enzyme Powder (Tatcha)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product,"The GinZing Ultra-Hydrating Energy-Boosting Cream (Origins) has an average rating of 4.2 out of 5 across 80 reviews, while The Rice Polish Foaming Enzyme Powder (Tatcha) is rated 4.49 across 80 reviews. Given the small sample size and overlap in customer feedback, the current data is not sufficient to prove a meaningful difference in their ratings. 
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Revitalizing Supreme+ Youth Power Creme Moisturizer (Estée Lauder)"" and ""Cicapair Tiger Grass Cream (Dr. Jart+)"" rated differently?",NOT_PROVEN,DIFFERENT,rating_by_product,"The ""Revitalizing Supreme+ Youth Power Creme Moisturizer (Estée Lauder)"" has an average rating of 4.12 across 80 reviews. Meanwhile, the ""Cicapair Tiger Grass Cream (Dr. Jart+)"" has a higher average rating of 4.38 across 80 reviews. Based on these sample ratings, the two products are rated differently.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Watermelon Glow Niacinamide Dew Drops (Glow Recipe)"" and ""Original Skin Matte Moisturizer with Willowherb (Origins)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product,"The ""Watermelon Glow Niacinamide Dew Drops (Glow Recipe)"" has an average rating of 4.47 based on 80 reviews, while the ""Original Skin Matte Moisturizer with Willowherb (Origins)"" has an average rating of 4.22 based on 80 reviews. 
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Grape Water Moisturizing Face Mist (Caudalie)"" and ""Moisturizing Eye Bomb with Squalane (belif)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product,"The Grape Water Moisturizing Face Mist (Caudalie) has an average rating of 4.51 across 80 reviews, while the Moisturizing Eye Bomb with Squalane (belif) has an average rating of 4.72 across 80 reviews. 
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""A-Passioni Retinol Cream (Drunk Elephant)"" and ""Retinol Eye Stick (Peace Out)"" rated differently?",NOT_PROVEN,DIFFERENT,rating_by_product,"""A-Passioni Retinol Cream (Drunk Elephant)"" has an average rating of 4.31 with 80 reviews, while ""Retinol Eye Stick (Peace Out)"" has an average rating of 4.01 with 80 reviews. Given this difference, the products are rated differently based on the data.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Lip Sleeping Mask Intense Hydration with Vitamin C (LANEIGE)"" and ""The Serum Stick: Treatment & Touch Up Balm (Tatcha)"" rated differently?",NOT_PROVEN,DIFFERENT,rating_by_product,"The ""Lip Sleeping Mask Intense Hydration with Vitamin C (LANEIGE)"" has an average rating of 4.05 across 80 reviews, while ""The Serum Stick: Treatment & Touch Up Balm (Tatcha)"" has an average rating of 4.45 across 80 reviews. Given this difference in their ratings, they are rated differently.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Clear Improvement Active Charcoal Mask to Clear Pores (Origins)"" and ""Cleansing & Exfoliating Wipes (SEPHORA COLLECTION)"" rated differently?",NOT_PROVEN,DIFFERENT,rating_by_product,"The ""Clear Improvement Active Charcoal Mask to Clear Pores (Origins)"" has an average rating of 4.56 based on 80 reviews, while the ""Cleansing & Exfoliating Wipes (SEPHORA COLLECTION)"" is rated at 4.12 across 80 reviews.
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Lala Retro Whipped Refillable Moisturizer with Ceramides (Drunk Elephant)"" and ""Salicylic Acid Acne Healing Dots (Peace Out)"" rated differently?",NOT_PROVEN,DIFFERENT,rating_by_product,"The Lala Retro Whipped Refillable Moisturizer has an average rating of 4.01 across 80 reviews, while the Salicylic Acid Acne Healing Dots have an average rating of 4.42 across 80 reviews. Given the sample size and rating difference, the data shows they are rated differently.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Cold Plunge Pore Mask (OLEHENRIKSEN)"" and ""Brumisateur Natural Mineral Water Facial Spray Travel Duo (Evian)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product,"Yes, the ""Cold Plunge Pore Mask (OLEHENRIKSEN)"" has an average rating of 4.31 with 80 reviews, while the ""Brumisateur Natural Mineral Water Facial Spray Travel Duo (Evian)"" has a higher average rating of 4.58 with 80 reviews. 
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Rosebud Salve in a Tube (Rosebud Perfume Co.)"" and ""PHAT Glow Facial Mask (OLEHENRIKSEN)"" rated differently?",NOT_PROVEN,NOT_PROVEN,rating_by_product,"The Rosebud Salve in a Tube has an average rating of 4.66 across 80 reviews, while the PHAT Glow Facial Mask has an average rating of 4.35 across 80 reviews. Although Rosebud Salve scores slightly higher, this small gap could be due to chance given the sample size. 
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Triple Algae Eye Renewal Balm Eye Cream (Algenist)"" and ""Alpha Beta Extra Strength Daily Peel Pads (Dr. Dennis Gross Skincare)"" rated differently?",NOT_PROVEN,DIFFERENT,rating_by_product,"The ""Triple Algae Eye Renewal Balm Eye Cream (Algenist)"" has an average rating of 4.58 with 80 reviews, while the ""Alpha Beta Extra Strength Daily Peel Pads (Dr. Dennis Gross Skincare)"" is rated 4.79 with 80 reviews. Based on these scores, they are rated slightly differently, though both maintain high customer satisfaction.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""U.F.O. Salicylic Acid BHA Acne Treatment Face Oil (Sunday Riley)"" and ""Original Skin Retexturizing Mask with Rose Clay (Origins)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"U.F.O. Salicylic Acid BHA Acne Treatment Face Oil (Sunday Riley) has an average rating of 3.98 across 80 reviews. Original Skin Retexturizing Mask with Rose Clay (Origins) has a higher average rating of 4.74 across 80 reviews. The observed difference in customer ratings between these two products is significant.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Cicapair Tiger Grass Color Correcting Treatment SPF 30 (Dr. Jart+)"" and ""Aqua Bomb Brightening Vitamin C Cream (belif)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"The Cicapair Tiger Grass Color Correcting Treatment SPF 30 (Dr. Jart+) has an average rating of 4.16 based on 80 reviews. In comparison, the Aqua Bomb Brightening Vitamin C Cream (belif) has a higher average rating of 4.59 based on 80 reviews. 
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Vegan Milk Moisturizer (MILK MAKEUP)"" and ""5 Stars Retinol + Niacinamide Eye Serum (Sunday Riley)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"The Vegan Milk Moisturizer (MILK MAKEUP) has an average rating of 4.3 across 80 reviews, while the 5 Stars Retinol + Niacinamide Eye Serum (Sunday Riley) has an average rating of 4.7 across 80 reviews. Since their average ratings differ by 0.4 stars, they are rated differently.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Watermelon Glow Niacinamide Sunscreen SPF 50 (Glow Recipe)"" and ""Squalane + Vitamin C Rose Firming Oil (Biossance)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"The ""Watermelon Glow Niacinamide Sunscreen SPF 50 (Glow Recipe)"" has an average rating of 3.88 across 80 reviews. The ""Squalane + Vitamin C Rose Firming Oil (Biossance)"" has an average rating of 4.36 across 80 reviews. 
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Estee Lauder Advanced Night Repair Synchronized Multi-Recovery Complex Serum (Estée Lauder)"" and ""Cream Skin Toner & Moisturizer (LANEIGE)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"The Estee Lauder Advanced Night Repair Serum has an average rating of 4.16 across 80 reviews, while the LANEIGE Cream Skin Toner & Moisturizer is rated 4.53 across 80 reviews. Based on these average scores from the provided sample, the two products are rated differently. 
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Slaai Makeup-Melting Butter Cleanser (Drunk Elephant)"" and ""Moisture Surge 100H Auto-Replenishing Hydrator Moisturizer (CLINIQUE)"" rated differently?",DIFFERENT,NOT_PROVEN,rating_by_product,"The Slaai Makeup-Melting Butter Cleanser has an average rating of 3.86 based on 80 reviews. Meanwhile, the Moisture Surge 100H Auto-Replenishing Hydrator Moisturizer has an average rating of 4.16 based on 80 reviews. Given the small sample size, the observed difference of 0.30 could be due to chance.
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Natural Moisturizing Factors + HA (The Ordinary)"" and ""Rose & Hyaluronic Acid Deep Hydration Moisturizer (fresh)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"Yes, ""Natural Moisturizing Factors + HA (The Ordinary)"" has an average rating of 3.9 out of 80 reviews, while ""Rose & Hyaluronic Acid Deep Hydration Moisturizer (fresh)"" has an average rating of 4.65 out of 80 reviews. 
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Caffeine Eye Cream (The INKEY List)"" and ""Balancing Force Oil Control Toner (OLEHENRIKSEN)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"Yes, ""Caffeine Eye Cream (The INKEY List)"" has an average rating of 3.79 across 80 reviews, while ""Balancing Force Oil Control Toner (OLEHENRIKSEN)"" is rated at 4.22 across 80 reviews. 
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Protini Polypeptide Firming Refillable Moisturizer (Drunk Elephant)"" and ""Magic Cream Moisturizer with Hyaluronic Acid (Charlotte Tilbury)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"The ""Protini Polypeptide Firming Refillable Moisturizer (Drunk Elephant)"" has an average rating of 3.81 out of 5 across 80 reviews. In comparison, the ""Magic Cream Moisturizer with Hyaluronic Acid (Charlotte Tilbury)"" has a higher average rating of 4.33 out of 5 across 80 reviews. Given the noticeable gap in their average scores, the two products are rated differently based on the sample data.
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Daily Greens Oil-Free Gel Moisturizer with Moringa and Papaya (Farmacy)"" and ""Strawberry Lip Balm (Rosebud Perfume Co.)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"The ""Daily Greens Oil-Free Gel Moisturizer with Moringa and Papaya (Farmacy)"" has an average rating of 4.22 out of 80 reviews. The ""Strawberry Lip Balm (Rosebud Perfume Co.)"" has an average rating of 4.79 out of 80 reviews. 
+
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
+"Are ""Watermelon Pink Juice Oil-Free Moisturizer (Glow Recipe)"" and ""Plum Plump Hyaluronic Acid Serum (Glow Recipe)"" rated differently?",DIFFERENT,NOT_PROVEN,rating_by_product,"The Watermelon Pink Juice Oil-Free Moisturizer has an average rating of 4.08 across 80 reviews, while the Plum Plump Hyaluronic Acid Serum has an average rating of 4.3 across 80 reviews. Given the small sample size of reviews, this minor difference could easily be due to chance.
+
+VERDICT: NOT_PROVEN",gemini-3.5-flash-lite
+"Are ""Lippe Balm (Drunk Elephant)"" and ""Unseen Sunscreen SPF 40 PA+++ (Supergoop!)"" rated differently?",DIFFERENT,DIFFERENT,rating_by_product,"""Lippe Balm (Drunk Elephant)"" has an average rating of 3.76 across 80 reviews, while ""Unseen Sunscreen SPF 40 PA+++ (Supergoop!)"" is rated 4.29 across 80 reviews. Based on these averages, the two products are rated differently.
+VERDICT: DIFFERENT",gemini-3.5-flash-lite
