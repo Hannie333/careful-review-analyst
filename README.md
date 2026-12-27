@@ -2,7 +2,7 @@
 
 An AI agent that knows when the data is not enough to decide.
 
-**[Try the demo](https://careful-review-analyst-ph6fpty6vmkjdjwmrrcdw7.streamlit.app)** · **[Read the report](PROJECT_REPORT.md)**
+**[Try the demo](https://careful-review-analyst-ph6fpty6vmkjdjwmrrcdw7.streamlit.app)** | **[Read the report](PROJECT_REPORT.md)**
 
 ## The problem
 A shop manager is choosing between two face creams. After 80 reviews each, one has 4.3 stars and the other 4.1. Is one really better, or is the gap just chance? This agent checks the evidence before it answers.
@@ -84,4 +84,4 @@ streamlit run app.py
 `build_dataset.py`, `build_hard_set.py` and `check_rules.py` need the original Kaggle file `reviews_0-250.csv`, for example `python3 check_rules.py "reviews_0-250.csv"`.
 
 ## Credits
-Data: [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews) by nadyinky on Kaggle, CC BY 4.0; `reviews.csv` and `reviews_hard.csv` are cleaned samples. The code and report were written with help from an AI assistant (Claude).
+Data: [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews) by nadyinky on Kaggle, CC BY 4.0; `reviews.csv` and `reviews_hard.csv` are cleaned samples.
